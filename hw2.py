@@ -5,15 +5,14 @@ from datetime import datetime
 from aiogram import Bot, Dispatcher
 from aiogram.types import Message, ReplyKeyboardMarkup, KeyboardButton
 from aiogram.filters import Command, CommandStart
-from aiogram.client.default import DefaultBotProperties
+#from aiogram.client.default import DefaultBotProperties
 from dotenv import load_dotenv
 
 load_dotenv()
 TOKEN = os.getenv('TOKEN')
 
 bot = Bot(
-    token=TOKEN,
-    default=DefaultBotProperties(parse_mode="HTML")
+    token=TOKEN
 )
 
 dp = Dispatcher()
